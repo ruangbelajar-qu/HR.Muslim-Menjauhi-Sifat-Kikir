@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis 50 Soal: Pemahaman Hadis</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=LPMQ:wght@400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Style khusus untuk teks Arab agar lebih rapi */
+        .arabic-text {
+            font-family: 'LPMQ', 'Traditional Arabic', serif;
+            font-size: 1.75rem; /* 28px */
+            line-height: 2.5rem; /* 40px */
+            direction: rtl;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 p-4 md:p-10">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Judul dan Teks Hadis -->
+        <header class="text-center mb-10 bg-white p-8 rounded-xl shadow-lg">
+            <h1 class="text-3xl md:text-4xl font-bold text-blue-700 mb-4">Kuis Pemahaman Hadis</h1>
+            <p class="text-lg text-gray-600">Uji pemahaman Anda tentang 3 pilar utama dalam hadis berikut:</p>
+            <blockquote class="my-6">
+                <p class="arabic-text text-gray-900">
+                    مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ ، وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا ، وَمَا تَوَاضَعَ أَحَدٌ للَّهِ إِلاَّ رَفَعَهُ اللَّهُ
+                </p>
+            </blockquote>
+            <p class="text-md md:text-lg text-gray-700 italic">
+                "Sedekah tidak akan mengurangi harta, Allah tidak akan menambah seorang hamba yang pemaaf melainkan kemuliaan, dan tidaklah seorang bertawadhu karena Allah melainkan Allah akan mengangkat derajatnya."
+                <br> (HR. Muslim)
+            </p>
+        </header>
+
+        <!-- NAVIGASI BAGIAN (BARU) -->
+        <nav class="flex flex-wrap justify-center gap-2 md:gap-4 mb-8">
+            <button type="button" class="navBtn bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold transition hover:bg-blue-700" data-target="bagian1">
+                Bagian 1
+            </button>
+            <button type="button" class="navBtn bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-lg font-semibold transition hover:bg-blue-100" data-target="bagian2">
+                Bagian 2
+            </button>
+            <button type="button" class="navBtn bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-lg font-semibold transition hover:bg-blue-100" data-target="bagian3">
+                Bagian 3
+            </button>
+            <button type="button" class="navBtn bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-lg font-semibold transition hover:bg-blue-100" data-target="bagian4">
+                Bagian 4
+            </button>
+            <button type="button" class="navBtn bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-lg font-semibold transition hover:bg-blue-100" data-target="bagian5">
+                Bagian 5
+            </button>
+        </nav>
+        <!-- AKHIR NAVIGASI BAGIAN -->
+
+        <!-- Konten Kuis -->
+        <main>
+            <form id="quizForm" class="space-y-12">
+
+                <!-- ==================
+                     BAGIAN 1: PEMAHAMAN UMUM
+                     ================== -->
+                <section id="bagian1">
+                    <h2 class="text-2xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">Bagian 1: Pemahaman Umum Hadis (Soal 1-10)</h2>
+                    <div class="space-y-6">
+                        
+                        <!-- Soal 1 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">1. Hadis di atas secara garis besar menjelaskan tentang tiga amalan utama. Amalan-amalan tersebut adalah...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q1" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Sedekah, memaafkan, dan tawadhu (rendah hati) karena Allah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q1" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Sholat, puasa, dan haji sebagai tiang utama agama.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q1" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Berbakti kepada orang tua, menyambung silaturahmi, dan berbuat baik pada tetangga.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q1" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menjaga lisan, menepati janji, dan amanah dalam pekerjaan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 2 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">2. Siapakah perawi utama hadis ini yang sering kita dengar namanya?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q2" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Hadis ini diriwayatkan oleh Imam Muslim, dari sahabat Abu Hurairah Radhiyallahu 'anhu.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q2" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Hadis ini diriwayatkan oleh Imam Bukhari, dari sahabat Abdullah bin Umar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q2" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Hadis ini diriwayatkan oleh Imam Tirmidzi, dari sahabat Anas bin Malik.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q2" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Hadis ini diriwayatkan oleh Imam Ahmad, dari sahabat Aisyah Radhiyallahu 'anha.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 3 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">3. Apa arti dari kata `إِلاَّ عِزًّا` (illa 'izzan) dalam konteks hadis ini?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q3" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Harta benda yang melimpah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q3" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Kekuatan fisik yang luar biasa.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q3" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Kemuliaan, kehormatan, dan kewibawaan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q3" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Jabatan tinggi dalam pemerintahan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 4 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">4. Apa arti dari kata `تَوَاضَعَ` (tawadha'a) dalam hadis ini?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q4" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Seseorang yang selalu merasa takut dan minder.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q4" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Seseorang yang bersikap rendah hati dan tidak sombong.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q4" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Seseorang yang sengaja merendahkan diri untuk mendapat pujian.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q4" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Seseorang yang tidak peduli dengan penampilan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 5 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">5. Ketiga amalan dalam hadis ini memiliki satu kesamaan, yaitu...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q5" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Semuanya adalah amalan yang terlihat berat bagi nafsu, namun balasannya sangat besar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q5" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Semuanya hanya bisa dilakukan oleh orang-orang kaya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q5" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Semuanya berkaitan dengan ibadah ritual di masjid.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q5" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Semuanya akan mengurangi kehormatan seseorang di mata manusia.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 6 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">6. Apa balasan yang dijanjikan Allah bagi orang yang bersikap tawadhu?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q6" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Allah akan memberinya harta yang banyak.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q6" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Allah akan mengangkat derajatnya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q6" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Allah akan membuatnya terkenal di media sosial.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q6" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Allah akan menjadikannya pemimpin yang ditakuti.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 7 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">7. Apa pesan utama yang ingin disampaikan oleh hadis ini?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q7" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Bahwa amalan sosial (sedekah, maaf, tawadhu) memiliki ganjaran yang bertentangan dengan logika materi duniawi.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q7" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Bahwa untuk menjadi mulia, seseorang harus fokus mencari harta dan kekuasaan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q7" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Bahwa ibadah ritual lebih penting daripada ibadah sosial.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q7" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Bahwa bersikap pemaaf akan membuat seseorang terlihat lemah dan mudah direndahkan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 8 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">8. Kata `مَا نَقَصَتْ` (maa naqashat) berarti "tidak berkurang". Ini adalah bentuk penegasan untuk melawan...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q8" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Perasaan malas untuk beribadah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q8" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Anggapan manusia bahwa memberi akan membuat miskin.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q8" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Keinginan untuk menjadi pemaaf.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q8" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sifat sombong dan angkuh.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 9 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">9. Apa syarat agar sikap tawadhu (rendah hati) itu mendatangkan ganjaran dari Allah?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q9" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Dilakukan di depan banyak orang agar dilihat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q9" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Dilakukan hanya kepada orang yang lebih tinggi jabatannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q9" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Dilakukan dengan niat `لِلَّهِ` (karena Allah).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q9" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Dilakukan agar mendapatkan imbalan materi dari manusia.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 10 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">10. Janji Allah dalam hadis ini (harta tidak berkurang, ditambah kemuliaan, diangkat derajat) berlaku di...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q10" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Hanya di akhirat kelak, tidak di dunia.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q10" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Hanya di dunia saja, sebagai balasan langsung.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q10" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Di dunia (dengan keberkahan dan kemuliaan) dan di akhirat (dengan pahala dan derajat tinggi).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q10" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Hanya bagi para nabi dan rasul.</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tombol Cek & Hasil Bagian 1 -->
+                    <div class="text-center mt-8">
+                        <button type="button" id="submitBtn1" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:bg-blue-700 transition duration-300">
+                            Cek Jawaban Bagian 1
+                        </button>
+                    </div>
+                    <div id="results1" class="hidden mt-6 bg-blue-50 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">Hasil Bagian 1</h3>
+                        <p class="text-center text-xl mb-4">Skor Anda: <span id="score1" class="font-bold text-blue-600">0</span> / 10</p>
+                        <div class="text-center">
+                            <button type="button" class="retryBtnSection bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition" data-section="1" data-start-q="1" data-end-q="10">
+                                Ulangi Bagian 1
+                            </button>
+                            <!-- Tombol Lanjut dihapus -->
+                        </div>
+                    </div>
+                    <!-- Akhir Tombol Cek & Hasil Bagian 1 -->
+
+                </section>
+
+                <!-- ==================
+                     BAGIAN 2: FOKUS PADA SEDEKAH
+                     ================== -->
+                <section id="bagian2" class="hidden">
+                    <h2 class="text-2xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">Bagian 2: Fokus pada Sedekah (Soal 11-20)</h2>
+                    <div class="space-y-6">
+
+                        <!-- Soal 11 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">11. Apa makna "Sedekah tidak akan mengurangi harta" (مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ) secara lebih mendalam?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q11" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Jumlah nominal uang di rekening bank tidak akan berubah sama sekali setelah transfer sedekah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q11" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Harta akan berkurang secara fisik, tetapi Allah akan menggantinya dengan keberkahan, pahala, dan rezeki dari arah lain.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q11" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sedekah hanya dihitung jika jumlahnya besar, jika kecil tetap akan mengurangi harta.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q11" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Harta tidak berkurang karena akan dikembalikan oleh penerima sedekah di kemudian hari.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 12 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">12. Bagaimana cara Allah "mengganti" harta yang disedekahkan sehingga tidak terasa berkurang?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q12" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Hanya dengan pahala di akhirat, di dunia pasti berkurang.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q12" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Dengan memberkahi harta yang tersisa, membukakan pintu rezeki baru, dan memberi pahala yang berlipat ganda.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q12" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Dengan membuat kita lupa bahwa kita pernah memiliki harta tersebut.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q12" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Dengan cara transfer balik ke rekening kita sejumlah yang sama persis.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 13 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">13. Pernyataan ini bertujuan untuk melawan sifat apa dalam diri manusia?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q13" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Sifat kikir, bakhil, dan takut miskin karena berinfak.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q13" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Sifat boros dan menghambur-hamburkan uang.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q13" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sifat sombong karena memiliki banyak harta.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q13" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sifat iri hati melihat harta orang lain.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 14 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">14. Manakah di bawah ini yang BUKAN termasuk bentuk "berkah" dari sedekah?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q14" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Harta yang tersisa terasa cukup untuk kebutuhan hidup.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q14" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Keluarga menjadi harmonis dan anak-anak sehat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q14" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Terhindar dari musibah atau penyakit yang seharusnya memakan biaya besar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q14" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Nama kita menjadi terkenal dan dipuji sebagai dermawan di mana-mana.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 15 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">15. Apakah janji "harta tidak berkurang" ini hanya berlaku untuk sedekah wajib (zakat)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q15" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Ya, hadis ini khusus membahas tentang zakat mal.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q15" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Tidak, kata "sedekah" dalam hadis ini bersifat umum, mencakup zakat dan sedekah sunnah (infak).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q15" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Hanya berlaku untuk sedekah sunnah, tidak termasuk zakat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q15" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Hanya berlaku untuk sedekah dalam bentuk uang, bukan barang.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 16 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">16. Selain menambah harta, apa manfaat lain dari sedekah yang diajarkan Islam?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q16" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Menghapus dosa, menolak bala, dan melembutkan hati.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q16" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Membuat seseorang menjadi sombong dan riya'.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q16" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Mengurangi waktu untuk beribadah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q16" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menimbulkan permusuhan dengan orang yang tidak diberi.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 17 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">17. Bagaimana jika seseorang bersedekah namun hartanya terlihat berkurang dan ia menjadi miskin?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q17" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Itu berarti hadis ini tidak benar dan tidak berlaku untuknya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q17" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Mungkin ada masalah dengan niatnya, atau itu adalah ujian dari Allah untuk melihat kesabarannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q17" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Seharusnya dia tidak bersedekah jika tahu akan menjadi miskin.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q17" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Dia harus segera meminta kembali sedekah yang telah diberikannya.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 18 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">18. Konsep "harta tidak berkurang" ini mengajarkan kita untuk memiliki keyakinan penuh bahwa...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q18" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Manusia adalah pemilik mutlak hartanya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q18" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Allah adalah Ar-Razzaq (Maha Pemberi Rezeki) dan akan menjamin rezeki hamba-Nya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q18" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Penerima sedekah pasti akan membalas dengan yang lebih baik.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q18" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Bekerja keras adalah satu-satunya cara mendapatkan harta.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 19 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">19. Apa hikmahnya mengapa hadis ini menempatkan sedekah di urutan pertama?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q19" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Karena sedekah adalah amalan yang paling sulit dilakukan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q19" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Karena cinta harta adalah salah satu fitrah manusia yang paling kuat, sehingga perlu ditegaskan jaminannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q19" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Karena memaafkan dan tawadhu adalah amalan yang tidak penting.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q19" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Karena hanya orang kaya yang bisa mengamalkan hadis ini.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 20 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">20. Sedekah yang paling utama adalah...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q20" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Sedekah saat lapang, banyak harta, dan dalam keadaan sehat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q20" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Sedekah saat sempit, takut miskin, namun masih berangan-angan kaya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q20" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sedekah saat sudah tua dan menjelang ajal.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q20" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sedekah dengan jumlah yang sangat besar agar dipuji.</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tombol Cek & Hasil Bagian 2 -->
+                    <div class="text-center mt-8">
+                        <button type="button" id="submitBtn2" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:bg-blue-700 transition duration-300">
+                            Cek Jawaban Bagian 2
+                        </button>
+                    </div>
+                    <div id="results2" class="hidden mt-6 bg-blue-50 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">Hasil Bagian 2</h3>
+                        <p class="text-center text-xl mb-4">Skor Anda: <span id="score2" class="font-bold text-blue-600">0</span> / 10</p>
+                        <div class="text-center">
+                            <button type="button" class="retryBtnSection bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition" data-section="2" data-start-q="11" data-end-q="20">
+                                Ulangi Bagian 2
+                            </button>
+                            <!-- Tombol Lanjut dihapus -->
+                        </div>
+                    </div>
+                    <!-- Akhir Tombol Cek & Hasil Bagian 2 -->
+
+                </section>
+
+                <!-- ==================
+                     BAGIAN 3: FOKUS PADA MEMAAFKAN
+                     ================== -->
+                <section id="bagian3" class="hidden">
+                    <h2 class="text-2xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">Bagian 3: Fokus pada Memaafkan (Soal 21-30)</h2>
+                    <div class="space-y-6">
+
+                        <!-- Soal 21 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">21. Apa makna "Allah tidak akan menambah seorang hamba yang pemaaf melainkan kemuliaan" (وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q21" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Orang yang memaafkan akan langsung diberi jabatan tinggi oleh masyarakat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q21" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Memaafkan adalah tanda kelemahan, tetapi Allah akan membalasnya dengan kemuliaan di akhirat saja.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q21" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Meskipun di mata manusia terlihat 'kalah' atau 'lemah', di sisi Allah dan di hati manusia lain, ia akan mendapatkan kemuliaan dan kehormatan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q21" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Kemuliaan berarti orang yang memaafkan tidak akan pernah disakiti lagi oleh siapapun.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 22 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">22. Hadis ini menentang anggapan umum bahwa...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q22" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Memaafkan adalah tanda kelemahan dan kehinaan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q22" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Membalas dendam adalah perbuatan yang terpuji.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q22" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Memaafkan itu mudah dilakukan oleh siapa saja.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q22" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Memaafkan hanya boleh jika diminta.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 23 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">23. Mengapa memaafkan justru menambah kemuliaan (`عِزًّا`)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q23" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Karena menunjukkan bahwa dia mampu mengalahkan hawa nafsunya sendiri, yang merupakan kemenangan terbesar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q23" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Karena orang yang dimaafkan akan merasa berhutang budi dan akan memujinya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q23" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Karena dengan memaafkan, dia bisa menuntut ganti rugi yang lebih besar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q23" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Karena itu adalah strategi untuk membuat musuh lengah.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 24 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">24. Kemuliaan (`عِزًّا`) yang dimaksud dalam hadis ini utamanya adalah...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q24" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Kemuliaan di sisi manusia, yaitu popularitas.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q24" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Kemuliaan di sisi Allah dan ketenangan batin di dunia.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q24" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Kemuliaan dalam bentuk kekayaan materi.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q24" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Kemuliaan karena berhasil membalas dendam dengan tuntas.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 25 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">25. Seseorang yang memilih untuk memaafkan padahal ia mampu untuk membalas dendam, menunjukkan bahwa ia...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q25" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Adalah orang yang bodoh karena menyia-nyiakan kesempatan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q25" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Adalah orang yang takut untuk berkelahi.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q25" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Memiliki kekuatan jiwa, kontrol diri, dan mengharap ridha Allah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q25" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sedang merencanakan balas dendam yang lebih kejam.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 26 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">26. Apa perbedaan antara memaafkan (`عَفْوٍ`) dengan menahan amarah (`كظم الغيظ`)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q26" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Tidak ada bedanya, keduanya sama-sama berarti diam saat marah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q26" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Menahan amarah adalah level di bawah, sedangkan memaafkan adalah level lebih tinggi dimana hati sudah ikhlas dan tidak ada dendam.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q26" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Memaafkan berarti melupakan, sedangkan menahan amarah berarti tetap mengingat kesalahan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q26" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menahan amarah lebih mulia daripada memaafkan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 27 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">27. Sifat pemaaf sangat erat kaitannya dengan salah satu nama Allah (Asmaul Husna), yaitu...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q27" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Al-'Afuww (Maha Pemaaf) dan Al-Ghafur (Maha Pengampun).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q27" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Al-Muntaqim (Maha Penyiksa).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q27" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Al-Jabbar (Maha Perkasa).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q27" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Al-Hasib (Maha Menghitung).</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 28 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">28. Jika seseorang terus-menerus disakiti oleh orang yang sama, apakah hadis ini berarti dia harus selalu memaafkan tanpa syarat?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q28" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Ya, harus memaafkan dan membiarkan diri disakiti terus-menerus.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q28" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Tidak, memaafkan dianjurkan, namun membela diri dari kezaliman dan menjaga diri juga wajib.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q28" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Dia harus segera membalas dendam dengan yang lebih kejam.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q28" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Dia harus memaafkan, tetapi sambil mendoakan keburukan bagi orang tersebut.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 29 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">29. Manfaat psikologis (kejiwaan) bagi orang yang pemaaf adalah...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q29" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Hati menjadi lebih tenang, damai, dan terbebas dari beban dendam.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q29" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Selalu merasa gelisah karena merasa 'kalah'.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q29" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Menjadi sombong karena merasa lebih baik dari orang lain.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q29" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menjadi stres karena harus berpura-pura baik.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 30 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">30. Memaafkan akan menambah kemuliaan. Di sisi lain, menolak untuk memaafkan dan menyimpan dendam akan...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q30" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Membuat hati menjadi keras, hidup tidak tenang, dan merusak hubungan sosial.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q30" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Menambah kemuliaan yang sejati di mata manusia.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q30" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Membuat seseorang dihormati karena ketegasannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q30" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menjaga harga diri dan kehormatan keluarga.</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tombol Cek & Hasil Bagian 3 -->
+                    <div class="text-center mt-8">
+                        <button type="button" id="submitBtn3" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:bg-blue-700 transition duration-300">
+                            Cek Jawaban Bagian 3
+                        </button>
+                    </div>
+                    <div id="results3" class="hidden mt-6 bg-blue-50 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">Hasil Bagian 3</h3>
+                        <p class="text-center text-xl mb-4">Skor Anda: <span id="score3" class="font-bold text-blue-600">0</span> / 10</p>
+                        <div class="text-center">
+                            <button type="button" class="retryBtnSection bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition" data-section="3" data-start-q="21" data-end-q="30">
+                                Ulangi Bagian 3
+                            </button>
+                            <!-- Tombol Lanjut dihapus -->
+                        </div>
+                    </div>
+                    <!-- Akhir Tombol Cek & Hasil Bagian 3 -->
+
+                </section>
+
+                <!-- ==================
+                     BAGIAN 4: FOKUS PADA TAWADHU
+                     ================== -->
+                <section id="bagian4" class="hidden">
+                    <h2 class="text-2xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">Bagian 4: Fokus pada Tawadhu (Soal 31-40)</h2>
+                    <div class="space-y-6">
+
+                        <!-- Soal 31 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">31. Apa makna "dan tidaklah seorang bertawadhu karena Allah melainkan Allah akan mengangkat derajatnya" (وَمَا تَوَاضَعَ أَحَدٌ للَّهِ إِلاَّ رَفَعَهُ اللَّهُ)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q31" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Orang yang rendah hati akan selalu menjadi bawahan dan tidak akan pernah naik jabatan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q31" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Allah akan mengangkat derajatnya di sisi-Nya, memberinya kedudukan mulia di hati manusia, dan meninggikannya di akhirat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q31" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Rendah hati berarti merendahkan diri di depan orang kaya agar diberi uang.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q31" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Allah akan mengangkatnya secara fisik ke tempat yang lebih tinggi.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 32 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">32. Apa syarat utama agar sikap tawadhu (rendah hati) itu diterima dan diganjar oleh Allah?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q32" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Dilakukan dengan niat `لِلَّهِ` (lillah / karena Allah), bukan karena ingin dipuji atau takut pada manusia.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q32" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Dilakukan hanya di depan atasan atau orang penting.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q32" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Dilakukan dengan memakai pakaian yang paling sederhana.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q32" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Dilakukan agar mendapat keuntungan duniawi.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 33 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">33. Apa lawan dari sifat tawadhu (rendah hati)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q33" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Al-Kibr (sombong) dan 'Ujub (membanggakan diri).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q33" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Al-Haya' (malu).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q33" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) As-Shidq (jujur).</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q33" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Al-Wafa' (menepati janji).</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 34 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">34. Bagaimana cara Allah `رَفَعَهُ` (mengangkat derajatnya) orang yang tawadhu di dunia?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q34" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Allah akan membuat orang lain segan, hormat, dan cinta kepadanya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q34" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Allah akan membuatnya miskin agar terlihat rendah hati.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q34" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Allah akan membuatnya dijauhi oleh teman-temannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q34" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Allah akan memberinya kekuatan fisik untuk mengalahkan orang sombong.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 35 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">35. Apa perbedaan antara Tawadhu (rendah hati) dengan At-Tadzallul (merendahkan diri/hina)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q35" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Tidak ada bedanya, keduanya sama-sama baik.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q35" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Tawadhu adalah rendah hati karena Allah, sedangkan Tadzallul adalah menghinakan diri di depan manusia untuk urusan duniawi.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q35" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Tawadhu hanya untuk orang miskin, Tadzallul untuk orang kaya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q35" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Tawadhu itu dosa, Tadzallul itu pahala.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 36 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">36. Manakah contoh sikap tawadhu yang benar?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q36" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Seorang pejabat yang mau duduk dan makan bersama rakyat biasa tanpa merasa jijik.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q36" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Seorang yang kaya raya yang selalu menceritakan kekayaannya agar orang tahu dia hebat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q36" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Seorang yang berilmu yang selalu menyalahkan dan meremehkan pendapat orang lain.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q36" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Seorang bawahan yang menunduk-nunduk berlebihan di depan atasan agar cepat naik pangkat.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 37 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">37. Sebaliknya, orang yang sombong (tidak tawadhu), Allah akan...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q37" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Mengangkat derajatnya lebih tinggi lagi.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q37" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Merendahkan dan menghinakannya, meskipun ia merasa dirinya hebat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q37" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Membiarkannya dan tidak peduli padanya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q37" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Memberinya harta yang lebih banyak.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 38 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">38. Mengapa seseorang harus tawadhu (rendah hati)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q38" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Karena menyadari bahwa semua kelebihan (harta, ilmu, jabatan) adalah titipan dari Allah dan bukan miliknya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q38" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Karena dia memang tidak memiliki kelebihan apapun.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q38" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Agar orang lain kasihan dan membantunya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q38" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Supaya tidak perlu bersedekah.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 39 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">39. Manakah yang BUKAN ciri orang tawadhu?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q39" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Mau menerima kebenaran meskipun datang dari orang yang lebih muda atau lebih rendah statusnya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q39" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Tidak suka menonjolkan diri dan tidak gila pujian.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q39" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Meremehkan orang lain dan merasa dirinya paling benar.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q39" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Mau melayani orang lain (miskin, tua, dll) tanpa merasa gengsi.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 40 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">40. Apa hubungan antara tawadhu dengan ilmu?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q40" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Semakin tinggi ilmu seseorang, seharusnya semakin tawadhu, seperti padi yang semakin berisi semakin merunduk.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q40" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Semakin tinggi ilmu, semakin berhak seseorang untuk sombong.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q40" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Orang yang tawadhu adalah orang yang bodoh dan tidak berilmu.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q40" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Ilmu dan tawadhu tidak memiliki hubungan sama sekali.</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tombol Cek & Hasil Bagian 4 -->
+                    <div class="text-center mt-8">
+                        <button type="button" id="submitBtn4" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:bg-blue-700 transition duration-300">
+                            Cek Jawaban Bagian 4
+                        </button>
+                    </div>
+                    <div id="results4" class="hidden mt-6 bg-blue-50 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">Hasil Bagian 4</h3>
+                        <p class="text-center text-xl mb-4">Skor Anda: <span id="score4" class="font-bold text-blue-600">0</span> / 10</p>
+                        <div class="text-center">
+                            <button type="button" class="retryBtnSection bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition" data-section="4" data-start-q="31" data-end-q="40">
+                                Ulangi Bagian 4
+                            </button>
+                            <!-- Tombol Lanjut dihapus -->
+                        </div>
+                    </div>
+                    <!-- Akhir Tombol Cek & Hasil Bagian 4 -->
+
+                </section>
+
+                <!-- ==================
+                     BAGIAN 5: APLIKASI DAN ANALISIS
+                     ================== -->
+                <section id="bagian5" class="hidden">
+                    <h2 class="text-2xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">Bagian 5: Aplikasi dan Analisis (Soal 41-50)</h2>
+                    <div class="space-y-6">
+
+                        <!-- Soal 41 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">41. Seseorang difitnah oleh rekan kerjanya sehingga reputasinya rusak. Berdasarkan hadis ini, sikap yang paling utama adalah...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q41" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Segera membalas dengan fitnah yang lebih kejam agar rekan kerjanya jera.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q41" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Melakukan klarifikasi (tabayyun) dan jika memungkinkan, memaafkan rekannya demi kemuliaan dari Allah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q41" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Diam saja dan pasrah menerima fitnah tersebut tanpa melakukan apapun.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q41" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Keluar dari pekerjaan dan tidak mau memaafkan selamanya.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 42 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">42. Seorang pengusaha sukses yang memulai usahanya dari nol, sering menceritakan kegagalannya di masa lalu dan tidak malu bergaul dengan pedagang kecil. Sikap ini mencerminkan...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q42" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Sikap sombong karena pamer kesuksesan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q42" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Sikap tidak bersyukur atas kesuksesannya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q42" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sikap tawadhu (rendah hati) karena Allah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q42" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sikap cari perhatian (riya').</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 43 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">43. Ketika seseorang ragu untuk bersedekah karena takut uangnya tidak cukup untuk kebutuhan bulan depan, hadis ini mengingatkan bahwa...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q43" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Keraguan itu benar, sebaiknya jangan bersedekah sama sekali.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q43" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Allah menjamin bahwa sedekah tidak akan mengurangi harta, bahkan akan menambah keberkahan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q43" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Bersedekah hanya boleh jika sudah memiliki tabungan untuk 10 tahun ke depan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q43" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sebaiknya berhutang dulu untuk kebutuhan, baru bersedekah.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 44 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">44. Apa hubungan antara ketiga amalan dalam hadis ini (sedekah, maaf, tawadhu)?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q44" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Ketiganya tidak berhubungan, bisa dipilih salah satu saja.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q44" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Perlu sikap tawadhu untuk bisa ikhlas bersedekah dan tulus memaafkan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q44" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sedekah adalah yang utama, dua lainnya hanya pelengkap.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q44" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Memaafkan adalah amalan paling sulit, jadi cukup itu saja.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 45 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">45. Seseorang bersikap sangat rendah hati di depan atasannya, tetapi sangat sombong dan kasar kepada bawahan atau pelayan. Sikap ini...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q45" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Adalah tawadhu yang benar karena sesuai tempatnya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q45" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Bukan tawadhu, melainkan sikap 'menjilat' (tadzallul) untuk dunia dan sombong kepada yang lemah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q45" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Adalah sikap profesional dalam bekerja.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q45" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Akan diangkat derajatnya oleh Allah karena rendah hati pada atasan.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 46 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">46. "Harta tidak berkurang", "ditambah kemuliaan", "diangkat derajatnya". Semua balasan ini bersifat...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q46" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Menambah, bukan mengurangi. Ini menunjukkan sifat Allah Yang Maha Pemurah.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q46" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Mengurangi, karena di dunia terlihat berkurang.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q46" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Sementara, karena hanya berlaku di dunia.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q46" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Tidak pasti, tergantung keberuntungan.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 47 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">47. Jika seorang pemimpin memaafkan kesalahan besar bawahannya (yang tidak disengaja), apa dampak positifnya berdasarkan hadis ini?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q47" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Pemimpin itu akan kehilangan wibawa dan bawahannya akan semakin 'ngelunjak'.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q47" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Pemimpin itu akan dimuliakan oleh Allah, dihormati bawahannya, dan loyalitas tim akan meningkat.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q47" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Perusahaan akan rugi karena pemimpinnya terlalu lembek.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q47" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Tidak ada dampaknya sama sekali.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 48 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">48. Mengamalkan hadis ini secara konsisten akan berdampak pada masyarakat, yaitu...</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q48" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Menciptakan masyarakat yang individualis dan materialistis.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q48" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Menciptakan masyarakat yang penuh dendam dan saling curiga.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q48" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Menciptakan masyarakat yang harmonis, saling peduli, pemaaf, dan tidak ada kesombongan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q48" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Menciptakan masyarakat yang lemah dan mudah dijajah.</span></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Soal 49 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">49. Seseorang bersedekah 1 Miliar Rupiah dan mempublikasikannya agar orang lain termotivasi. Namun, di hatinya ada sedikit rasa bangga. Bagaimana hadis ini memandangnya?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q49" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Sedekahnya pasti ditolak karena ada rasa bangga.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q49" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Poin "sedekah" terpenuhi, namun poin "tawadhu" (lawan dari bangga/sombong) tidak terpenuhi, sehingga pahalanya berkurang.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q49" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Itu adalah sikap tawadhu yang sempurna.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q49" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Sedekah itu akan mengurangi hartanya karena tidak ikhlas.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Soal 50 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="font-semibold text-lg mb-4">50. Apa kesimpulan akhir dari hadis ini bagi seorang muslim?</p>
+                            <div class="space-y-3">
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q50" value="a" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(a) Bahwa standar kesuksesan di mata Allah (berkah, mulia, derajat tinggi) berbanding lurus dengan amalan sosial.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q50" value="b" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(b) Bahwa standar kesuksesan adalah mengumpulkan harta sebanyak-banyaknya.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q50" value="c" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(c) Bahwa membalas dendam itu wajib untuk menjaga kehormatan.</span></label>
+                                <label class="flex items-center p-3 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer"><input type="radio" name="q50" value="d" class="mr-3 text-blue-600 focus:ring-blue-500"><span>(d) Bahwa menjadi pemaaf adalah kerugian besar di dunia.</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tombol Cek & Hasil Bagian 5 -->
+                    <div class="text-center mt-8">
+                        <button type="button" id="submitBtn5" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:bg-blue-700 transition duration-300">
+                            Cek Jawaban Bagian 5
+                        </button>
+                    </div>
+                    <div id="results5" class="hidden mt-6 bg-blue-50 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">Hasil Bagian 5</h3>
+                        <p class="text-center text-xl mb-4">Skor Anda: <span id="score5" class="font-bold text-blue-600">0</span> / 10</p>
+                        <div class="text-center">
+                            <button type="button" class="retryBtnSection bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition" data-section="5" data-start-q="41" data-end-q="50">
+                                Ulangi Bagian 5
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Akhir Tombol Cek & Hasil Bagian 5 -->
+
+                </section>
+
+            </form>
+
+            <!-- Tombol Submit -->
+            <div class="text-center mt-12 mb-8 hidden"> <!-- Disembunyikan, diganti per bagian -->
+                <button type="button" id="submitBtn" class="bg-blue-600 text-white px-10 py-4 rounded-lg font-semibold text-lg shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                    Selesai & Cek Jawaban
+                </button>
+            </div>
+
+            <!-- Hasil Kuis (Tersembunyi) -->
+            <div id="results" class="hidden max-w-4xl mx-auto mt-10 bg-white p-8 rounded-xl shadow-2xl"> <!-- Div ini tidak terpakai lagi -->
+                <h2 class="text-3xl font-bold text-center mb-6 text-blue-700">Hasil Kuis Anda</h2>
+                <p class="text-center text-2xl mb-4">Skor Anda:</p>
+                <p class="text-center text-7xl font-bold text-blue-600 mb-6">
+                    <span id="score">0</span> / 50
+                </p>
+                <p class="text-center text-xl mb-8">
+                    Jawaban Benar: <span id="correctAnswersCount" class="font-bold text-green-600">0</span>
+                    | Jawaban Salah: <span id="wrongAnswersCount" class="font-bold text-red-600">0</span>
+                </p>
+                
+                <div class="text-center">
+                    <button type="button" id="retryBtn" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-300 transition duration-300">
+                        Ulangi Kuis
+                    </button>
+                </div>
+
+                <!-- Review Jawaban -->
+                <div id="review" class="mt-10 border-t border-gray-200 pt-6 space-y-4">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Tinjauan Jawaban</h3>
+                    <!-- Konten review akan diisi oleh JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Tombol Ulangi Semua Kuis -->
+            <div id="retryAllDiv" class="hidden text-center mt-12 mb-8">
+                <button type="button" id="retryAllBtn" class="bg-red-600 text-white px-10 py-4 rounded-lg font-semibold text-lg shadow-lg hover:bg-red-700 transition duration-300">
+                    Ulangi Seluruh Kuis
+                </button>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const quizForm = document.getElementById('quizForm');
+            const retryAllDiv = document.getElementById('retryAllDiv');
+            const retryAllBtn = document.getElementById('retryAllBtn');
+            // Hapus referensi global yang tidak terpakai
+            // const submitBtn = document.getElementById('submitBtn');
+            // const resultsDiv = document.getElementById('results');
+            // const scoreSpan = document.getElementById('score');
+            // const correctAnswersSpan = document.getElementById('correctAnswersCount');
+            // const wrongAnswersSpan = document.getElementById('wrongAnswersCount');
+            // const reviewDiv = document.getElementById('review');
+            // const retryBtn = document.getElementById('retryBtn');
+
+            // Kunci Jawaban (Total 50)
+            const correctAnswers = [
+                'a', 'a', 'c', 'b', 'a', 'b', 'a', 'b', 'c', 'c', // Bagian 1 (1-10)
+                'b', 'b', 'a', 'd', 'b', 'a', 'b', 'b', 'b', 'b', // Bagian 2 (11-20)
+                'c', 'a', 'a', 'b', 'c', 'b', 'a', 'b', 'a', 'a', // Bagian 3 (21-30)
+                'b', 'a', 'a', 'a', 'b', 'a', 'b', 'a', 'c', 'a', // Bagian 4 (31-40)
+                'b', 'c', 'b', 'b', 'b', 'a', 'b', 'c', 'b', 'a'  // Bagian 5 (41-50)
+            ];
+
+            // (BARU) Logika Navigasi Bagian
+            const navButtons = document.querySelectorAll('.navBtn');
+            const allSections = document.querySelectorAll('main section');
+
+            navButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetId = button.dataset.target;
+                    
+                    // Sembunyikan semua section
+                    allSections.forEach(section => {
+                        section.classList.add('hidden');
+                    });
+                    
+                    // Tampilkan section yang dituju
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        targetSection.classList.remove('hidden');
+                         // Scroll ke atas section
+                        const sectionTop = targetSection.offsetTop;
+                        window.scrollTo({ top: sectionTop - 20, behavior: 'smooth' });
+                    }
+                    
+                    // Atur style tombol aktif
+                    navButtons.forEach(btn => {
+                        btn.classList.remove('bg-blue-600', 'text-white', 'hover:bg-blue-700');
+                        btn.classList.add('bg-white', 'text-blue-600', 'border', 'border-blue-600', 'hover:bg-blue-100');
+                    });
+                    button.classList.add('bg-blue-600', 'text-white', 'hover:bg-blue-700');
+                    button.classList.remove('bg-white', 'text-blue-600', 'border', 'border-blue-600', 'hover:bg-blue-100');
+                });
+            });
+
+
+            // Fungsi untuk memproses pengecekan per bagian
+            function checkSection(sectionNumber, startQ, endQ) {
+                let score = 0;
+                const submitBtn = document.getElementById(`submitBtn${sectionNumber}`);
+                const resultsDiv = document.getElementById(`results${sectionNumber}`);
+                const scoreSpan = document.getElementById(`score${sectionNumber}`);
+
+                // Loop untuk 10 pertanyaan di bagian ini
+                for (let i = startQ - 1; i < endQ; i++) {
+                    const questionNumber = i + 1;
+                    const questionName = `q${questionNumber}`;
+                    const correctAnswer = correctAnswers[i];
+                    const selectedOption = quizForm.querySelector(`input[name="${questionName}"]:checked`);
+                    
+                    const questionDiv = quizForm.querySelector(`input[name="${questionName}"]`).closest('.bg-white');
+                    const labels = questionDiv.querySelectorAll('label');
+
+                    // Reset style label
+                    labels.forEach(label => {
+                        label.classList.remove('bg-green-100', 'border-green-400', 'bg-red-100', 'border-red-400', 'font-bold', 'bg-blue-100', 'border-blue-400');
+                    });
+
+                    if (selectedOption) {
+                        const userAnswer = selectedOption.value;
+                        const userLabel = selectedOption.closest('label');
+
+                        if (userAnswer === correctAnswer) {
+                            score++;
+                            userLabel.classList.add('bg-green-100', 'border-green-400', 'font-bold');
+                        } else {
+                            userLabel.classList.add('bg-red-100', 'border-red-400', 'font-bold');
+                            const correctLabel = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswer}"]`).closest('label');
+                            correctLabel.classList.add('bg-green-100', 'border-green-400');
+                        }
+                    } else {
+                        // Tidak dijawab
+                        const correctLabel = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswer}"]`).closest('label');
+                        correctLabel.classList.add('bg-blue-100', 'border-blue-400');
+                    }
+                }
+
+                // Tampilkan hasil
+                scoreSpan.textContent = score;
+                resultsDiv.classList.remove('hidden');
+                submitBtn.classList.add('hidden'); // Sembunyikan tombol cek
+
+                // Tampilkan tombol Ulangi Semua jika ini bagian terakhir
+                if (sectionNumber === 5) {
+                    retryAllDiv.classList.remove('hidden');
+                }
+
+                // Scroll ke hasil
+                resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            // Hapus Fungsi untuk navigasi sequential
+            /*
+            document.querySelectorAll('.nextBtn').forEach(button => {
+                button.addEventListener('click', () => {
+                    const nextSectionId = button.dataset.nextSection;
+                    const nextSection = document.getElementById(nextSectionId);
+                    
+                    // Sembunyikan section saat ini
+                    button.closest('section').classList.add('hidden'); 
+                    
+                    // Tampilkan section berikutnya
+                    if (nextSection) {
+                        nextSection.classList.remove('hidden');
+                        // Scroll ke atas section baru
+                        window.scrollTo({ top: nextSection.offsetTop - 20, behavior: 'smooth' });
+                    }
+                });
+            });
+            */
+            
+            // Fungsi untuk mengulangi bagian
+            document.querySelectorAll('.retryBtnSection').forEach(button => {
+                button.addEventListener('click', () => {
+                    const sectionNumber = button.dataset.section;
+                    const startQ = parseInt(button.dataset.startQ);
+                    const endQ = parseInt(button.dataset.endQ);
+                    
+                    const submitBtn = document.getElementById(`submitBtn${sectionNumber}`);
+                    const resultsDiv = document.getElementById(`results${sectionNumber}`);
+                    
+                    // Sembunyikan hasil, tampilkan tombol cek
+                    resultsDiv.classList.add('hidden');
+                    submitBtn.classList.remove('hidden');
+                    
+                    // Reset jawaban & style di bagian ini
+                    for (let i = startQ; i <= endQ; i++) {
+                        const questionName = `q${i}`;
+                        const radioButtons = quizForm.querySelectorAll(`input[name="${questionName}"]`);
+                        radioButtons.forEach(rb => {
+                            rb.checked = false;
+                            const label = rb.closest('label');
+                            label.classList.remove('bg-green-100', 'border-green-400', 'bg-red-100', 'border-red-400', 'font-bold', 'bg-blue-100', 'border-blue-400');
+                        });
+                    }
+                    
+                    // Scroll ke atas bagian
+                    const sectionTop = document.getElementById(`bagian${sectionNumber}`).offsetTop;
+                    window.scrollTo({ top: sectionTop - 20, behavior: 'smooth' });
+                });
+            });
+
+            // Tambahkan event listener untuk setiap tombol Cek Jawaban
+            document.getElementById('submitBtn1').addEventListener('click', () => checkSection(1, 1, 10));
+            document.getElementById('submitBtn2').addEventListener('click', () => checkSection(2, 11, 20));
+            document.getElementById('submitBtn3').addEventListener('click', () => checkSection(3, 21, 30));
+            document.getElementById('submitBtn4').addEventListener('click', () => checkSection(4, 31, 40));
+            document.getElementById('submitBtn5').addEventListener('click', () => checkSection(5, 41, 50));
+            
+            // Tombol Ulangi Seluruh Kuis (reload halaman)
+            retryAllBtn.addEventListener('click', () => {
+                window.location.reload();
+            });
+
+            // Hapus event listener global yang lama
+            /*
+            submitBtn.addEventListener('click', () => {
+                let score = 0;
+                let wrongAnswers = 0;
+                reviewDiv.innerHTML = ''; // Kosongkan review sebelumnya
+
+                // Loop untuk setiap pertanyaan
+                correctAnswers.forEach((correctAnswer, index) => {
+                    const questionNumber = index + 1;
+                    const questionName = `q${questionNumber}`;
+                    const selectedOption = quizForm.querySelector(`input[name="${questionName}"]:checked`);
+                    
+                    // Temukan elemen pertanyaan dan label
+                    const questionDiv = quizForm.querySelector(`input[name="${questionName}"]`).closest('.bg-white');
+                    const questionText = questionDiv.querySelector('p.font-semibold').textContent;
+                    const labels = questionDiv.querySelectorAll('label');
+
+                    // Buat elemen untuk review
+                    const reviewItem = document.createElement('div');
+                    reviewItem.className = 'p-4 rounded-lg border mb-4';
+                    let reviewContent = `<p class="font-bold text-lg">${questionText}</p>`;
+
+                    // Reset style label
+                    labels.forEach(label => {
+                        label.classList.remove('bg-green-100', 'border-green-400', 'bg-red-100', 'border-red-400', 'font-bold');
+                    });
+
+                    if (selectedOption) {
+                        const userAnswer = selectedOption.value;
+                        const userLabel = selectedOption.closest('label');
+
+                        if (userAnswer === correctAnswer) {
+                            score++;
+                            userLabel.classList.add('bg-green-100', 'border-green-400', 'font-bold');
+                            reviewContent += `<p class="text-green-700 mt-2">Jawaban Anda: (${userAnswer}) - Benar!</p>`;
+                            reviewItem.classList.add('border-green-300');
+                        } else {
+                            wrongAnswers++;
+                            userLabel.classList.add('bg-red-100', 'border-red-400', 'font-bold');
+                            const correctLabel = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswer}"]`).closest('label');
+                            correctLabel.classList.add('bg-green-100', 'border-green-400');
+                            
+                            reviewContent += `<p class="text-red-700 mt-2">Jawaban Anda: (${userAnswer}) - Salah.</p>`;
+                            reviewContent += `<p class="text-green-700 mt-1">Jawaban Benar: (${correctAnswer})</p>`;
+                            reviewItem.classList.add('border-red-300');
+                        }
+                    } else {
+                        // Tidak dijawab
+                        wrongAnswers++;
+                        const correctLabel = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswer}"]`).closest('label');
+                        correctLabel.classList.add('bg-blue-100', 'border-blue-400');
+                        
+                        reviewContent += `<p class="text-gray-600 mt-2">Anda tidak menjawab.</p>`;
+                        reviewContent += `<p class="text-green-700 mt-1">Jawaban Benar: (${correctAnswer})</p>`;
+                        reviewItem.classList.add('border-gray-300');
+                    }
+                    
+                    reviewItem.innerHTML = reviewContent;
+                    reviewDiv.appendChild(reviewItem);
+                });
+
+                // Tampilkan hasil
+                scoreSpan.textContent = score;
+                correctAnswersSpan.textContent = score;
+                wrongAnswersSpan.textContent = wrongAnswers;
+                resultsDiv.classList.remove('hidden');
+                submitBtn.classList.add('hidden'); // Sembunyikan tombol submit
+
+                // Scroll ke hasil
+                resultsDiv.scrollIntoView({ behavior: 'smooth' });
+            });
+            
+            retryBtn.addEventListener('click', () => {
+                // Reset form
+                quizForm.reset();
+                
+                // Hapus semua style dari label
+                const allLabels = quizForm.querySelectorAll('label');
+                allLabels.forEach(label => {
+                    label.classList.remove('bg-green-100', 'border-green-400', 'bg-red-100', 'border-red-400', 'font-bold', 'bg-blue-100', 'border-blue-400');
+                });
+                
+                // Sembunyikan hasil dan tampilkan tombol submit lagi
+                resultsDiv.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+                
+                // Scroll ke atas
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            */
+        });
+    </script>
+</body>
+</html>
+
+
